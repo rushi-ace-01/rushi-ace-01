@@ -23,14 +23,14 @@
 
 ```yaml
 name: Rushikesh Gavhane
-location: India
-current_focus: Building scalable full-stack applications & ML pipelines
+location: London, UK
+current_focus: Agentic AI Systems, Air-Gapped Enterprise LLMs & Guardrail Infra
 interests:
-  - Web Development (React, Next.js, Django)
-  - Machine Learning & Deep Learning
-  - Cloud Infrastructure & DevOps
-  - Data Engineering & Analytics
-fun_fact: I debug with console.log and I'm not ashamed 🤷‍♂️
+  - Autonomous AI Agents & Static-Analysis Guardrails
+  - Privacy-Preserving & Air-Gapped LLM Infrastructure
+  - Vectorless / Reasoning-Based Retrieval (PageIndex) & Evals
+  - Low-Latency AI Systems & Production ML Engineering
+fun_fact: I build static-analysis CI gates so AI agents don't delete production databases
 ```
 
 ---
