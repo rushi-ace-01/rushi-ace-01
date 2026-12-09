@@ -8,13 +8,9 @@
 
 <br/>
 
-<!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Rushikesh%20Gavhane&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer%20%7C%20Agentic%20AI%20%26%20LLM%20Infra&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" />
-
-
 <!-- SOCIAL BADGES - minimal style -->
 [![Instagram](https://img.shields.io/badge/-@rushi--ace--01-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/rushi-ace-01)
-[![LinkedIn](https://img.shields.io/badge/-Rushikesh%20Gavhane-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rushikesh-gavhane-281436251)
+[![LinkedIn](https://img.shields.io/badge/-Rushikesh%20Gavhane-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rushikesh-gavhane-ai)
 [![Gmail](https://img.shields.io/badge/-rushikeshgavhane820-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rushikeshgavhane820@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=rushi-ace-01&color=1f6feb&style=flat&label=Profile+Views)](https://github.com/rushi-ace-01)
 
