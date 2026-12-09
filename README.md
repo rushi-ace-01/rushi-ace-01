@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Rushikesh%20Gavhane&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI+Engineer+%7C+Agentic+AI+%26+LLM+Infrastructure&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Rushikesh%20Gavhane&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer%20%7C%20Agentic%20AI%20%26%20LLM%20Infra&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" />
 
 <!-- TYPING SVG -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+things+that+matter+%F0%9F%9A%80;From+data+pipelines+to+pixel-perfect+UIs;Always+learning%2C+always+shipping" alt="Typing SVG" /></a>
